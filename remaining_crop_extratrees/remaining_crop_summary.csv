@@ -1,0 +1,10 @@
+metric,value
+number_of_remaining_crops,31.0
+number_successfully_trained,21.0
+macro_MAE_t_ha,3.822717611865702
+macro_RMSE_t_ha,5.0864786599696465
+macro_R2,0.2349155622853017
+median_crop_R2,0.2691809094480774
+pooled_MAE_t_ha,3.8851459959466905
+pooled_RMSE_t_ha,6.655054880622801
+pooled_R2,0.8973344025578289

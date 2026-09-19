@@ -1,0 +1,7 @@
+feature_family,importance
+District,0.38075325
+Soil,0.28307384
+Weather,0.14093341
+Sentinel-2,0.10873366
+Sentinel-1,0.057687525
+Year,0.0288183

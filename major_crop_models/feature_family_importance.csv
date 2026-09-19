@@ -1,0 +1,73 @@
+crop,feature_family,importance
+Wheat,Soil,0.66106737
+Wheat,District,0.2583606
+Wheat,Sentinel-2,0.04382247
+Wheat,Weather,0.015431621
+Wheat,Sentinel-1,0.013400831
+Wheat,Year,0.007917195
+Rice,District,0.43432644
+Rice,Soil,0.28996152
+Rice,Weather,0.12732631
+Rice,Sentinel-2,0.08191155
+Rice,Sentinel-1,0.04751773
+Rice,Year,0.018956378
+Sugarcane,District,0.36863884
+Sugarcane,Soil,0.3363455
+Sugarcane,Weather,0.16249043
+Sugarcane,Sentinel-2,0.067886926
+Sugarcane,Sentinel-1,0.04596754
+Sugarcane,Year,0.018670807
+Maize (Autumn),District,0.38117677
+Maize (Autumn),Soil,0.24936852
+Maize (Autumn),Sentinel-2,0.18160422
+Maize (Autumn),Weather,0.13845624
+Maize (Autumn),Sentinel-1,0.040479835
+Maize (Autumn),Year,0.008914405
+Maize (Spring),District,0.44100943
+Maize (Spring),Soil,0.20250668
+Maize (Spring),Weather,0.12965697
+Maize (Spring),Sentinel-1,0.08509356
+Maize (Spring),Sentinel-2,0.075647414
+Maize (Spring),Year,0.066085994
+Rapeseed & Mustard,Weather,0.37638602
+Rapeseed & Mustard,District,0.27868414
+Rapeseed & Mustard,Soil,0.13841543
+Rapeseed & Mustard,Sentinel-2,0.13278288
+Rapeseed & Mustard,Sentinel-1,0.058160406
+Rapeseed & Mustard,Year,0.015571154
+Bajra,District,0.4199216
+Bajra,Soil,0.24751315
+Bajra,Weather,0.11199433
+Bajra,Year,0.09911086
+Bajra,Sentinel-2,0.081160136
+Bajra,Sentinel-1,0.040299956
+Jowar,Soil,0.39282966
+Jowar,District,0.37827626
+Jowar,Sentinel-2,0.09697074
+Jowar,Weather,0.089181006
+Jowar,Sentinel-1,0.037822943
+Jowar,Year,0.004919408
+Gram,Soil,0.36860588
+Gram,District,0.34069824
+Gram,Sentinel-2,0.12361784
+Gram,Weather,0.088196
+Gram,Sentinel-1,0.06278542
+Gram,Year,0.016096579
+Moong,District,0.589004
+Moong,Weather,0.21259625
+Moong,Sentinel-2,0.07396663
+Moong,Soil,0.069074824
+Moong,Sentinel-1,0.043955464
+Moong,Year,0.011402781
+Sesamum,District,0.32668656
+Sesamum,Soil,0.25861126
+Sesamum,Sentinel-2,0.15782614
+Sesamum,Weather,0.12751903
+Sesamum,Sentinel-1,0.08553716
+Sesamum,Year,0.0438198
+Tobacco,District,0.35225603
+Tobacco,Sentinel-2,0.18760708
+Tobacco,Soil,0.1825864
+Tobacco,Sentinel-1,0.13122948
+Tobacco,Weather,0.11196668
+Tobacco,Year,0.034354236

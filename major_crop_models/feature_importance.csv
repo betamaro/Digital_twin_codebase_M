@@ -1,0 +1,752 @@
+crop,feature,importance,feature_family
+Wheat,numerical__clay_pct,0.56550455,Soil
+Wheat,categorical__district_Mianwali,0.098173775,District
+Wheat,categorical__district_Sargodha,0.07764214,District
+Wheat,numerical__soil_water_content_pct,0.07210782,Soil
+Wheat,categorical__district_Bhakkar,0.019631201,District
+Wheat,categorical__district_Khushab,0.013930819,District
+Wheat,numerical__NDRE_max,0.013012769,Sentinel-2
+Wheat,numerical__soil_organic_carbon_g_kg,0.012488723,Soil
+Wheat,numerical__GNDVI_max,0.011860539,Sentinel-2
+Wheat,categorical__district_Sheikhupura,0.010943804,District
+Wheat,numerical__soil_pH,0.008141123,Soil
+Wheat,numerical__year_model,0.007917195,Year
+Wheat,categorical__district_Kasur,0.006300997,District
+Wheat,numerical__minimum_temperature_C,0.00615639,Weather
+Wheat,categorical__district_Leiah,0.0057371752,District
+Wheat,numerical__VV_VH_max,0.0044973176,Sentinel-1
+Wheat,numerical__NDWI_max,0.004369173,Sentinel-2
+Wheat,numerical__rainfall_total_mm,0.0040864944,Weather
+Wheat,numerical__VH_mean,0.0039951093,Sentinel-1
+Wheat,categorical__district_Dera Ghazi Khan,0.00375767,District
+Wheat,numerical__GNDVI_mean,0.0032035196,Sentinel-2
+Wheat,categorical__district_Hafizabad,0.0031193201,District
+Wheat,categorical__district_Narowal,0.0030730534,District
+Wheat,numerical__sand_pct,0.0028251586,Soil
+Wheat,categorical__district_Jhang,0.002817528,District
+Wheat,numerical__EVI_max,0.0026160378,Sentinel-2
+Wheat,numerical__NDRE_mean,0.0025885513,Sentinel-2
+Wheat,numerical__NDWI_mean,0.002457544,Sentinel-2
+Wheat,categorical__district_Muzaffargarh,0.0021173682,District
+Wheat,categorical__district_Jhelum,0.0020384581,District
+Wheat,numerical__solar_radiation_MJ_m2,0.001830986,Weather
+Wheat,categorical__district_Gujranwala,0.0016846325,District
+Wheat,categorical__district_Nankana Sahib,0.0014352611,District
+Wheat,numerical__maximum_temperature_C,0.0014094369,Weather
+Wheat,numerical__EVI_mean,0.0014081165,Sentinel-2
+Wheat,numerical__VV_VH_mean,0.0013746262,Sentinel-1
+Wheat,numerical__VV_max,0.0013239863,Sentinel-1
+Wheat,numerical__NDVI_mean,0.0013218891,Sentinel-2
+Wheat,numerical__mean_temperature_C,0.0011557213,Weather
+Wheat,numerical__VH_max,0.0011248462,Sentinel-1
+Wheat,numerical__VV_mean,0.0010849453,Sentinel-1
+Wheat,numerical__NDVI_max,0.0009843305,Sentinel-2
+Wheat,categorical__district_Sahiwal,0.00094655296,District
+Wheat,categorical__district_Attock,0.00084654853,District
+Wheat,numerical__relative_humidity_mean,0.0007925924,Weather
+Wheat,categorical__district_Chiniot,0.0006177853,District
+Wheat,categorical__district_Vehari,0.00057804736,District
+Wheat,categorical__district_Chakwal,0.00056471763,District
+Wheat,categorical__district_Rahim Yar Khan,0.00046507313,District
+Wheat,categorical__district_Mandi Bahauddin,0.000378366,District
+Wheat,categorical__district_Sialkot,0.0002908057,District
+Wheat,categorical__district_Toba Tek Singh,0.00023726109,District
+Wheat,categorical__district_Rajanpur,0.0001809312,District
+Wheat,categorical__district_Lahore,0.00017527833,District
+Wheat,categorical__district_Rawalpindi,0.00016257896,District
+Wheat,categorical__district_Bahawalnagar,0.00014071217,District
+Wheat,categorical__district_Khanewal,0.00013466016,District
+Wheat,categorical__district_Pakpattan,8.493171e-05,District
+Wheat,categorical__district_Bahawalpur,7.327875e-05,District
+Wheat,categorical__district_Gujrat,2.6673346e-05,District
+Wheat,categorical__district_Lodhran,2.5327725e-05,District
+Wheat,categorical__district_Okara,2.2856053e-05,District
+Wheat,categorical__district_Multan,4.998896e-06,District
+Wheat,categorical__district_Faisalabad,0.0,District
+Rice,numerical__soil_water_content_pct,0.1841628,Soil
+Rice,categorical__district_Dera Ghazi Khan,0.12349231,District
+Rice,categorical__district_Okara,0.06252086,District
+Rice,categorical__district_Jhang,0.06092951,District
+Rice,numerical__maximum_temperature_C,0.054219116,Weather
+Rice,numerical__soil_pH,0.04373105,Soil
+Rice,numerical__soil_organic_carbon_g_kg,0.028132113,Soil
+Rice,categorical__district_Gujranwala,0.027626986,District
+Rice,categorical__district_Hafizabad,0.027374405,District
+Rice,categorical__district_Leiah,0.0257711,District
+Rice,numerical__solar_radiation_MJ_m2,0.022927033,Weather
+Rice,numerical__year_model,0.018956378,Year
+Rice,numerical__clay_pct,0.01841882,Soil
+Rice,numerical__mean_temperature_C,0.017288383,Weather
+Rice,numerical__sand_pct,0.015516744,Soil
+Rice,categorical__district_Toba Tek Singh,0.013695306,District
+Rice,numerical__minimum_temperature_C,0.01304248,Weather
+Rice,numerical__rainfall_total_mm,0.012520165,Weather
+Rice,numerical__VV_max,0.0124327075,Sentinel-1
+Rice,numerical__EVI_max,0.01148244,Sentinel-2
+Rice,categorical__district_Rawalpindi,0.01111997,District
+Rice,numerical__NDWI_max,0.010944534,Sentinel-2
+Rice,categorical__district_Sheikhupura,0.010664666,District
+Rice,numerical__NDVI_max,0.010239827,Sentinel-2
+Rice,categorical__district_Rajanpur,0.009913281,District
+Rice,categorical__district_Gujrat,0.00981043,District
+Rice,numerical__EVI_mean,0.009121666,Sentinel-2
+Rice,numerical__GNDVI_max,0.008831623,Sentinel-2
+Rice,numerical__NDRE_max,0.008671282,Sentinel-2
+Rice,categorical__district_Bhakkar,0.008494034,District
+Rice,numerical__VH_max,0.008491376,Sentinel-1
+Rice,numerical__VH_mean,0.008330998,Sentinel-1
+Rice,numerical__VV_mean,0.0075314823,Sentinel-1
+Rice,numerical__relative_humidity_mean,0.0073291347,Weather
+Rice,categorical__district_Multan,0.006871445,District
+Rice,categorical__district_Mandi Bahauddin,0.006741938,District
+Rice,numerical__NDVI_mean,0.006593166,Sentinel-2
+Rice,categorical__district_Sahiwal,0.006425228,District
+Rice,numerical__NDRE_mean,0.0060794326,Sentinel-2
+Rice,numerical__GNDVI_mean,0.00582636,Sentinel-2
+Rice,numerical__VV_VH_max,0.005486626,Sentinel-1
+Rice,numerical__VV_VH_mean,0.0052445396,Sentinel-1
+Rice,categorical__district_Bahawalnagar,0.0049262987,District
+Rice,numerical__NDWI_mean,0.004121218,Sentinel-2
+Rice,categorical__district_Rahim Yar Khan,0.0039309533,District
+Rice,categorical__district_Narowal,0.0035832624,District
+Rice,categorical__district_Khanewal,0.0027664276,District
+Rice,categorical__district_Jhelum,0.0020992232,District
+Rice,categorical__district_Khushab,0.0016921492,District
+Rice,categorical__district_Chiniot,0.0011476752,District
+Rice,categorical__district_Faisalabad,0.00074892916,District
+Rice,categorical__district_Lodhran,0.0004964166,District
+Rice,categorical__district_Mianwali,0.0004681154,District
+Rice,categorical__district_Nankana Sahib,0.000262822,District
+Rice,categorical__district_Kasur,0.00020473934,District
+Rice,categorical__district_Muzaffargarh,0.00018036355,District
+Rice,categorical__district_Sargodha,0.00013405379,District
+Rice,categorical__district_Sialkot,9.544173e-05,District
+Rice,categorical__district_Bahawalpur,8.6213324e-05,District
+Rice,categorical__district_Vehari,2.7015833e-05,District
+Rice,categorical__district_Pakpattan,1.5324467e-05,District
+Rice,categorical__district_Lahore,9.551842e-06,District
+Sugarcane,numerical__soil_pH,0.22100666,Soil
+Sugarcane,numerical__solar_radiation_MJ_m2,0.06634248,Weather
+Sugarcane,numerical__mean_temperature_C,0.062421847,Weather
+Sugarcane,categorical__district_Rajanpur,0.056730937,District
+Sugarcane,numerical__sand_pct,0.051283974,Soil
+Sugarcane,categorical__district_Pakpattan,0.038986817,District
+Sugarcane,categorical__district_Khushab,0.036801,District
+Sugarcane,categorical__district_Okara,0.031748496,District
+Sugarcane,categorical__district_Gujrat,0.031456802,District
+Sugarcane,categorical__district_Bahawalpur,0.024607472,District
+Sugarcane,numerical__soil_water_content_pct,0.023583839,Soil
+Sugarcane,numerical__soil_organic_carbon_g_kg,0.022281175,Soil
+Sugarcane,categorical__district_Gujranwala,0.021069963,District
+Sugarcane,categorical__district_Mianwali,0.019602388,District
+Sugarcane,categorical__district_Bahawalnagar,0.018912088,District
+Sugarcane,numerical__year_model,0.018670807,Year
+Sugarcane,numerical__clay_pct,0.018189834,Soil
+Sugarcane,numerical__minimum_temperature_C,0.016977374,Weather
+Sugarcane,categorical__district_Muzaffargarh,0.015907913,District
+Sugarcane,numerical__VV_max,0.014944114,Sentinel-1
+Sugarcane,numerical__NDRE_mean,0.013806324,Sentinel-2
+Sugarcane,numerical__NDVI_max,0.013583066,Sentinel-2
+Sugarcane,categorical__district_Hafizabad,0.01262404,District
+Sugarcane,categorical__district_Sargodha,0.011357621,District
+Sugarcane,categorical__district_Lodhran,0.01096661,District
+Sugarcane,categorical__district_Leiah,0.009754891,District
+Sugarcane,numerical__EVI_mean,0.009562776,Sentinel-2
+Sugarcane,numerical__VV_mean,0.0083324965,Sentinel-1
+Sugarcane,numerical__relative_humidity_mean,0.0073399125,Weather
+Sugarcane,numerical__VV_VH_max,0.0073253075,Sentinel-1
+Sugarcane,numerical__EVI_max,0.0072919824,Sentinel-2
+Sugarcane,numerical__VH_max,0.0062962323,Sentinel-1
+Sugarcane,numerical__GNDVI_max,0.005859007,Sentinel-2
+Sugarcane,numerical__VV_VH_mean,0.0058565806,Sentinel-1
+Sugarcane,numerical__NDRE_max,0.0058198785,Sentinel-2
+Sugarcane,numerical__maximum_temperature_C,0.0055342736,Weather
+Sugarcane,categorical__district_Sheikhupura,0.005505176,District
+Sugarcane,categorical__district_Multan,0.005415304,District
+Sugarcane,categorical__district_Vehari,0.0052146106,District
+Sugarcane,numerical__GNDVI_mean,0.004065495,Sentinel-2
+Sugarcane,categorical__district_Narowal,0.003888294,District
+Sugarcane,numerical__rainfall_total_mm,0.0038745333,Weather
+Sugarcane,numerical__NDVI_mean,0.0037596084,Sentinel-2
+Sugarcane,numerical__VH_mean,0.0032128103,Sentinel-1
+Sugarcane,categorical__district_Kasur,0.0024494326,District
+Sugarcane,numerical__NDWI_mean,0.0023014518,Sentinel-2
+Sugarcane,numerical__NDWI_max,0.0018373354,Sentinel-2
+Sugarcane,categorical__district_Jhang,0.0015328712,District
+Sugarcane,categorical__district_Jhelum,0.00086795026,District
+Sugarcane,categorical__district_Faisalabad,0.0007585365,District
+Sugarcane,categorical__district_Sialkot,0.0007550093,District
+Sugarcane,categorical__district_Khanewal,0.00061302655,District
+Sugarcane,categorical__district_Mandi Bahauddin,0.00031422512,District
+Sugarcane,categorical__district_Sahiwal,0.0002623785,District
+Sugarcane,categorical__district_Dera Ghazi Khan,0.00014861947,District
+Sugarcane,categorical__district_Bhakkar,0.00014505976,District
+Sugarcane,categorical__district_Toba Tek Singh,0.00010080827,District
+Sugarcane,categorical__district_Rahim Yar Khan,9.1427784e-05,District
+Sugarcane,categorical__district_Lahore,2.817038e-05,District
+Sugarcane,categorical__district_Nankana Sahib,1.4820115e-05,District
+Sugarcane,categorical__district_Chiniot,6.087657e-06,District
+Maize (Autumn),numerical__clay_pct,0.20776631,Soil
+Maize (Autumn),categorical__district_Rawalpindi,0.10781336,District
+Maize (Autumn),numerical__maximum_temperature_C,0.07777227,Weather
+Maize (Autumn),numerical__EVI_max,0.077623345,Sentinel-2
+Maize (Autumn),categorical__district_Rajanpur,0.06566663,District
+Maize (Autumn),categorical__district_Jhang,0.045055576,District
+Maize (Autumn),categorical__district_Muzaffargarh,0.03819012,District
+Maize (Autumn),numerical__mean_temperature_C,0.031739667,Weather
+Maize (Autumn),categorical__district_Mianwali,0.027716415,District
+Maize (Autumn),numerical__NDRE_max,0.02564158,Sentinel-2
+Maize (Autumn),numerical__GNDVI_max,0.023513613,Sentinel-2
+Maize (Autumn),categorical__district_Dera Ghazi Khan,0.02276631,District
+Maize (Autumn),categorical__district_Sargodha,0.016931921,District
+Maize (Autumn),numerical__soil_water_content_pct,0.01557736,Soil
+Maize (Autumn),categorical__district_Chakwal,0.01529876,District
+Maize (Autumn),numerical__NDVI_max,0.013949254,Sentinel-2
+Maize (Autumn),categorical__district_Jhelum,0.01277705,District
+Maize (Autumn),numerical__minimum_temperature_C,0.010795427,Weather
+Maize (Autumn),numerical__NDWI_max,0.010786807,Sentinel-2
+Maize (Autumn),numerical__VV_mean,0.010781082,Sentinel-1
+Maize (Autumn),numerical__VV_max,0.010394446,Sentinel-1
+Maize (Autumn),numerical__NDVI_mean,0.0101001235,Sentinel-2
+Maize (Autumn),numerical__GNDVI_mean,0.01000033,Sentinel-2
+Maize (Autumn),numerical__soil_pH,0.009637199,Soil
+Maize (Autumn),numerical__year_model,0.008914405,Year
+Maize (Autumn),numerical__soil_organic_carbon_g_kg,0.008908057,Soil
+Maize (Autumn),numerical__rainfall_total_mm,0.008702813,Weather
+Maize (Autumn),numerical__solar_radiation_MJ_m2,0.0075203013,Weather
+Maize (Autumn),numerical__sand_pct,0.007479586,Soil
+Maize (Autumn),categorical__district_Khushab,0.0073915934,District
+Maize (Autumn),numerical__VV_VH_max,0.0066952566,Sentinel-1
+Maize (Autumn),categorical__district_Mandi Bahauddin,0.006101185,District
+Maize (Autumn),numerical__EVI_mean,0.006017483,Sentinel-2
+Maize (Autumn),numerical__VV_VH_mean,0.0054473607,Sentinel-1
+Maize (Autumn),numerical__VH_mean,0.0048602554,Sentinel-1
+Maize (Autumn),categorical__district_Multan,0.004057154,District
+Maize (Autumn),categorical__district_Nankana Sahib,0.0037695416,District
+Maize (Autumn),categorical__district_Leiah,0.003712832,District
+Maize (Autumn),numerical__NDWI_mean,0.0026008643,Sentinel-2
+Maize (Autumn),numerical__VH_max,0.002301435,Sentinel-1
+Maize (Autumn),numerical__relative_humidity_mean,0.0019257618,Weather
+Maize (Autumn),categorical__district_Bahawalnagar,0.0013784318,District
+Maize (Autumn),numerical__NDRE_mean,0.001370823,Sentinel-2
+Maize (Autumn),categorical__district_Kasur,0.0007496379,District
+Maize (Autumn),categorical__district_Khanewal,0.0007097972,District
+Maize (Autumn),categorical__district_Toba Tek Singh,0.00025547502,District
+Maize (Autumn),categorical__district_Rahim Yar Khan,0.00022668595,District
+Maize (Autumn),categorical__district_Vehari,0.00015003348,District
+Maize (Autumn),categorical__district_Faisalabad,0.00014842904,District
+Maize (Autumn),categorical__district_Sialkot,0.00011392694,District
+Maize (Autumn),categorical__district_Bhakkar,6.8368936e-05,District
+Maize (Autumn),categorical__district_Gujranwala,4.200985e-05,District
+Maize (Autumn),categorical__district_Attock,3.4324486e-05,District
+Maize (Autumn),categorical__district_Lodhran,2.098773e-05,District
+Maize (Autumn),categorical__district_Pakpattan,1.3171135e-05,District
+Maize (Autumn),categorical__district_Okara,1.0666175e-05,District
+Maize (Autumn),categorical__district_Bahawalpur,4.474294e-06,District
+Maize (Autumn),categorical__district_Chiniot,1.9001047e-06,District
+Maize (Autumn),categorical__district_Sahiwal,0.0,District
+Maize (Autumn),categorical__district_Gujrat,0.0,District
+Maize (Autumn),categorical__district_Hafizabad,0.0,District
+Maize (Autumn),categorical__district_Narowal,0.0,District
+Maize (Autumn),categorical__district_Lahore,0.0,District
+Maize (Autumn),categorical__district_Sheikhupura,0.0,District
+Maize (Spring),categorical__district_Chakwal,0.20225008,District
+Maize (Spring),numerical__soil_water_content_pct,0.07286347,Soil
+Maize (Spring),numerical__year_model,0.066085994,Year
+Maize (Spring),numerical__soil_pH,0.053059958,Soil
+Maize (Spring),categorical__district_Multan,0.044483818,District
+Maize (Spring),numerical__sand_pct,0.036457635,Soil
+Maize (Spring),categorical__district_Khanewal,0.033667,District
+Maize (Spring),categorical__district_Mandi Bahauddin,0.03151055,District
+Maize (Spring),numerical__soil_organic_carbon_g_kg,0.029101912,Soil
+Maize (Spring),numerical__VH_mean,0.028699405,Sentinel-1
+Maize (Spring),numerical__rainfall_total_mm,0.02781064,Weather
+Maize (Spring),numerical__minimum_temperature_C,0.025868343,Weather
+Maize (Spring),categorical__district_Hafizabad,0.024344686,District
+Maize (Spring),numerical__solar_radiation_MJ_m2,0.021732504,Weather
+Maize (Spring),numerical__maximum_temperature_C,0.020795003,Weather
+Maize (Spring),numerical__relative_humidity_mean,0.019141026,Weather
+Maize (Spring),categorical__district_Jhang,0.018189078,District
+Maize (Spring),categorical__district_Sheikhupura,0.016895914,District
+Maize (Spring),categorical__district_Toba Tek Singh,0.016621858,District
+Maize (Spring),numerical__EVI_max,0.01432395,Sentinel-2
+Maize (Spring),numerical__mean_temperature_C,0.014309456,Weather
+Maize (Spring),categorical__district_Gujranwala,0.014225022,District
+Maize (Spring),numerical__GNDVI_mean,0.013817387,Sentinel-2
+Maize (Spring),numerical__VV_max,0.013720507,Sentinel-1
+Maize (Spring),categorical__district_Nankana Sahib,0.013591678,District
+Maize (Spring),numerical__VV_mean,0.012085737,Sentinel-1
+Maize (Spring),numerical__VV_VH_max,0.011517521,Sentinel-1
+Maize (Spring),numerical__clay_pct,0.011023699,Soil
+Maize (Spring),numerical__VV_VH_mean,0.010863456,Sentinel-1
+Maize (Spring),numerical__NDWI_max,0.009585174,Sentinel-2
+Maize (Spring),numerical__NDVI_max,0.009334979,Sentinel-2
+Maize (Spring),numerical__VH_max,0.008206931,Sentinel-1
+Maize (Spring),numerical__EVI_mean,0.0078003434,Sentinel-2
+Maize (Spring),numerical__NDRE_max,0.006947044,Sentinel-2
+Maize (Spring),categorical__district_Lahore,0.0062946705,District
+Maize (Spring),categorical__district_Sialkot,0.0060566296,District
+Maize (Spring),categorical__district_Bahawalnagar,0.0043287193,District
+Maize (Spring),numerical__GNDVI_max,0.0042104637,Sentinel-2
+Maize (Spring),numerical__NDWI_mean,0.0038341356,Sentinel-2
+Maize (Spring),numerical__NDVI_mean,0.0036715644,Sentinel-2
+Maize (Spring),categorical__district_Bahawalpur,0.003197173,District
+Maize (Spring),categorical__district_Sargodha,0.0030700797,District
+Maize (Spring),numerical__NDRE_mean,0.0021223703,Sentinel-2
+Maize (Spring),categorical__district_Faisalabad,0.00078547874,District
+Maize (Spring),categorical__district_Chiniot,0.0006966731,District
+Maize (Spring),categorical__district_Rahim Yar Khan,0.00050982245,District
+Maize (Spring),categorical__district_Lodhran,0.0002289309,District
+Maize (Spring),categorical__district_Vehari,3.0009487e-05,District
+Maize (Spring),categorical__district_Sahiwal,1.0671869e-05,District
+Maize (Spring),categorical__district_Rawalpindi,8.273772e-06,District
+Maize (Spring),categorical__district_Pakpattan,7.402525e-06,District
+Maize (Spring),categorical__district_Muzaffargarh,5.2292844e-06,District
+Maize (Spring),categorical__district_Narowal,0.0,District
+Maize (Spring),categorical__district_Khushab,0.0,District
+Maize (Spring),categorical__district_Okara,0.0,District
+Maize (Spring),categorical__district_Jhelum,0.0,District
+Maize (Spring),categorical__district_Dera Ghazi Khan,0.0,District
+Maize (Spring),categorical__district_Kasur,0.0,District
+Maize (Spring),categorical__district_Mianwali,0.0,District
+Rapeseed & Mustard,numerical__minimum_temperature_C,0.27985916,Weather
+Rapeseed & Mustard,numerical__mean_temperature_C,0.058045883,Weather
+Rapeseed & Mustard,numerical__clay_pct,0.045876127,Soil
+Rapeseed & Mustard,categorical__district_Rajanpur,0.042315613,District
+Rapeseed & Mustard,numerical__EVI_max,0.041455746,Sentinel-2
+Rapeseed & Mustard,categorical__district_Kasur,0.04111741,District
+Rapeseed & Mustard,categorical__district_Mianwali,0.03992326,District
+Rapeseed & Mustard,numerical__sand_pct,0.03869077,Soil
+Rapeseed & Mustard,numerical__soil_pH,0.031062298,Soil
+Rapeseed & Mustard,categorical__district_Bahawalpur,0.020975778,District
+Rapeseed & Mustard,numerical__GNDVI_max,0.019249493,Sentinel-2
+Rapeseed & Mustard,numerical__VV_VH_max,0.017301986,Sentinel-1
+Rapeseed & Mustard,numerical__NDRE_max,0.016987933,Sentinel-2
+Rapeseed & Mustard,numerical__year_model,0.015571154,Year
+Rapeseed & Mustard,categorical__district_Jhelum,0.014994924,District
+Rapeseed & Mustard,categorical__district_Hafizabad,0.0149641,District
+Rapeseed & Mustard,numerical__NDWI_max,0.01358701,Sentinel-2
+Rapeseed & Mustard,categorical__district_Rahim Yar Khan,0.013109961,District
+Rapeseed & Mustard,numerical__soil_organic_carbon_g_kg,0.013105454,Soil
+Rapeseed & Mustard,numerical__NDVI_max,0.011673854,Sentinel-2
+Rapeseed & Mustard,categorical__district_Sheikhupura,0.011528551,District
+Rapeseed & Mustard,categorical__district_Chakwal,0.0113988845,District
+Rapeseed & Mustard,numerical__VV_mean,0.011379494,Sentinel-1
+Rapeseed & Mustard,numerical__maximum_temperature_C,0.010818276,Weather
+Rapeseed & Mustard,categorical__district_Sialkot,0.010799105,District
+Rapeseed & Mustard,numerical__NDRE_mean,0.010217141,Sentinel-2
+Rapeseed & Mustard,numerical__rainfall_total_mm,0.009799976,Weather
+Rapeseed & Mustard,categorical__district_Narowal,0.009783674,District
+Rapeseed & Mustard,numerical__soil_water_content_pct,0.009680785,Soil
+Rapeseed & Mustard,numerical__relative_humidity_mean,0.009452524,Weather
+Rapeseed & Mustard,numerical__VV_VH_mean,0.008927257,Sentinel-1
+Rapeseed & Mustard,numerical__VV_max,0.008734672,Sentinel-1
+Rapeseed & Mustard,numerical__solar_radiation_MJ_m2,0.008410203,Weather
+Rapeseed & Mustard,categorical__district_Bhakkar,0.008184318,District
+Rapeseed & Mustard,categorical__district_Chiniot,0.008075218,District
+Rapeseed & Mustard,numerical__VH_max,0.0067350483,Sentinel-1
+Rapeseed & Mustard,numerical__EVI_mean,0.006485437,Sentinel-2
+Rapeseed & Mustard,numerical__NDVI_mean,0.0059396503,Sentinel-2
+Rapeseed & Mustard,numerical__GNDVI_mean,0.0057990663,Sentinel-2
+Rapeseed & Mustard,categorical__district_Muzaffargarh,0.0057095136,District
+Rapeseed & Mustard,numerical__VH_mean,0.0050819493,Sentinel-1
+Rapeseed & Mustard,categorical__district_Khanewal,0.0049569285,District
+Rapeseed & Mustard,categorical__district_Dera Ghazi Khan,0.0043070456,District
+Rapeseed & Mustard,categorical__district_Pakpattan,0.002853579,District
+Rapeseed & Mustard,categorical__district_Gujrat,0.0027586122,District
+Rapeseed & Mustard,categorical__district_Lahore,0.0022290456,District
+Rapeseed & Mustard,categorical__district_Faisalabad,0.0019488668,District
+Rapeseed & Mustard,categorical__district_Jhang,0.001926821,District
+Rapeseed & Mustard,numerical__NDWI_mean,0.0013875528,Sentinel-2
+Rapeseed & Mustard,categorical__district_Okara,0.0011145254,District
+Rapeseed & Mustard,categorical__district_Gujranwala,0.0011014083,District
+Rapeseed & Mustard,categorical__district_Sahiwal,0.00075152615,District
+Rapeseed & Mustard,categorical__district_Rawalpindi,0.000443337,District
+Rapeseed & Mustard,categorical__district_Khushab,0.0002789354,District
+Rapeseed & Mustard,categorical__district_Vehari,0.0002613692,District
+Rapeseed & Mustard,categorical__district_Leiah,0.0002594719,District
+Rapeseed & Mustard,categorical__district_Bahawalnagar,0.00023993853,District
+Rapeseed & Mustard,categorical__district_Multan,0.00023320831,District
+Rapeseed & Mustard,categorical__district_Attock,8.140711e-05,District
+Rapeseed & Mustard,categorical__district_Lodhran,3.672051e-05,District
+Rapeseed & Mustard,categorical__district_Toba Tek Singh,2.108599e-05,District
+Rapeseed & Mustard,categorical__district_Sargodha,0.0,District
+Rapeseed & Mustard,categorical__district_Mandi Bahauddin,0.0,District
+Rapeseed & Mustard,categorical__district_Nankana Sahib,0.0,District
+Bajra,numerical__year_model,0.09911086,Year
+Bajra,numerical__soil_organic_carbon_g_kg,0.09154131,Soil
+Bajra,categorical__district_Toba Tek Singh,0.08084538,District
+Bajra,numerical__soil_water_content_pct,0.07751452,Soil
+Bajra,numerical__maximum_temperature_C,0.05705767,Weather
+Bajra,categorical__district_Bhakkar,0.04948638,District
+Bajra,numerical__NDRE_max,0.03686629,Sentinel-2
+Bajra,numerical__soil_pH,0.034603514,Soil
+Bajra,categorical__district_Narowal,0.028876556,District
+Bajra,categorical__district_Muzaffargarh,0.02841065,District
+Bajra,numerical__mean_temperature_C,0.026531002,Weather
+Bajra,categorical__district_Multan,0.025380969,District
+Bajra,numerical__clay_pct,0.023671392,Soil
+Bajra,numerical__sand_pct,0.020182403,Soil
+Bajra,categorical__district_Rawalpindi,0.019250343,District
+Bajra,categorical__district_Leiah,0.015969938,District
+Bajra,categorical__district_Gujrat,0.014756556,District
+Bajra,numerical__VV_VH_max,0.014433178,Sentinel-1
+Bajra,categorical__district_Vehari,0.014252194,District
+Bajra,categorical__district_Khushab,0.013752989,District
+Bajra,categorical__district_Mianwali,0.01366332,District
+Bajra,categorical__district_Jhang,0.012426804,District
+Bajra,categorical__district_Sahiwal,0.0114857685,District
+Bajra,categorical__district_Khanewal,0.011068949,District
+Bajra,numerical__rainfall_total_mm,0.011046929,Weather
+Bajra,numerical__minimum_temperature_C,0.010288025,Weather
+Bajra,categorical__district_Chiniot,0.010248044,District
+Bajra,categorical__district_Jhelum,0.009764078,District
+Bajra,numerical__GNDVI_max,0.00810342,Sentinel-2
+Bajra,categorical__district_Rajanpur,0.0077007026,District
+Bajra,categorical__district_Pakpattan,0.0073483987,District
+Bajra,numerical__VV_mean,0.0073182546,Sentinel-1
+Bajra,numerical__EVI_max,0.007098076,Sentinel-2
+Bajra,numerical__VV_VH_mean,0.006998462,Sentinel-1
+Bajra,numerical__GNDVI_mean,0.006841813,Sentinel-2
+Bajra,categorical__district_Lodhran,0.006737857,District
+Bajra,categorical__district_Attock,0.006714354,District
+Bajra,categorical__district_Lahore,0.006507021,District
+Bajra,categorical__district_Sheikhupura,0.0056137615,District
+Bajra,numerical__EVI_mean,0.0050224285,Sentinel-2
+Bajra,categorical__district_Sialkot,0.0047434233,District
+Bajra,numerical__VH_max,0.004697416,Sentinel-1
+Bajra,categorical__district_Chakwal,0.0043460145,District
+Bajra,numerical__relative_humidity_mean,0.00418642,Weather
+Bajra,numerical__NDRE_mean,0.0040508723,Sentinel-2
+Bajra,numerical__NDVI_max,0.003965198,Sentinel-2
+Bajra,numerical__VV_max,0.0035250736,Sentinel-1
+Bajra,numerical__NDWI_max,0.003445937,Sentinel-2
+Bajra,numerical__VH_mean,0.003327572,Sentinel-1
+Bajra,numerical__NDWI_mean,0.0029885378,Sentinel-2
+Bajra,numerical__solar_radiation_MJ_m2,0.0028842872,Weather
+Bajra,numerical__NDVI_mean,0.002777563,Sentinel-2
+Bajra,categorical__district_Bahawalnagar,0.0025568968,District
+Bajra,categorical__district_Kasur,0.002293123,District
+Bajra,categorical__district_Nankana Sahib,0.001815242,District
+Bajra,categorical__district_Dera Ghazi Khan,0.0009577391,District
+Bajra,categorical__district_Bahawalpur,0.0008761421,District
+Bajra,categorical__district_Okara,0.0006181312,District
+Bajra,categorical__district_Faisalabad,0.0005392534,District
+Bajra,categorical__district_Mandi Bahauddin,0.0004363118,District
+Bajra,categorical__district_Sargodha,0.00041203146,District
+Bajra,categorical__district_Gujranwala,5.4087395e-05,District
+Bajra,categorical__district_Rahim Yar Khan,6.1528735e-06,District
+Bajra,categorical__district_Hafizabad,6.0419547e-06,District
+Jowar,numerical__clay_pct,0.21202905,Soil
+Jowar,categorical__district_Sahiwal,0.08794009,District
+Jowar,categorical__district_Toba Tek Singh,0.084918775,District
+Jowar,categorical__district_Kasur,0.06430857,District
+Jowar,numerical__soil_pH,0.06322358,Soil
+Jowar,numerical__soil_organic_carbon_g_kg,0.058909833,Soil
+Jowar,numerical__sand_pct,0.040028214,Soil
+Jowar,numerical__NDRE_mean,0.036452267,Sentinel-2
+Jowar,numerical__minimum_temperature_C,0.027863743,Weather
+Jowar,numerical__mean_temperature_C,0.0258843,Weather
+Jowar,numerical__GNDVI_max,0.025097301,Sentinel-2
+Jowar,categorical__district_Faisalabad,0.020125195,District
+Jowar,numerical__soil_water_content_pct,0.018638967,Soil
+Jowar,categorical__district_Multan,0.018443033,District
+Jowar,categorical__district_Chiniot,0.016171752,District
+Jowar,numerical__rainfall_total_mm,0.011274154,Weather
+Jowar,numerical__solar_radiation_MJ_m2,0.010606188,Weather
+Jowar,categorical__district_Gujranwala,0.009704488,District
+Jowar,categorical__district_Gujrat,0.009700432,District
+Jowar,numerical__VV_VH_max,0.009508085,Sentinel-1
+Jowar,numerical__VV_mean,0.008236079,Sentinel-1
+Jowar,numerical__GNDVI_mean,0.007883051,Sentinel-2
+Jowar,numerical__NDRE_max,0.0076586353,Sentinel-2
+Jowar,numerical__VV_max,0.0075628287,Sentinel-1
+Jowar,categorical__district_Lahore,0.0074044373,District
+Jowar,numerical__maximum_temperature_C,0.0073308297,Weather
+Jowar,numerical__EVI_mean,0.007145532,Sentinel-2
+Jowar,categorical__district_Bahawalpur,0.007134042,District
+Jowar,categorical__district_Jhelum,0.0069640116,District
+Jowar,categorical__district_Rajanpur,0.0064271763,District
+Jowar,numerical__relative_humidity_mean,0.006221793,Weather
+Jowar,categorical__district_Jhang,0.005952875,District
+Jowar,numerical__VH_max,0.0058945324,Sentinel-1
+Jowar,categorical__district_Sargodha,0.005153827,District
+Jowar,numerical__year_model,0.004919408,Year
+Jowar,categorical__district_Khushab,0.004670381,District
+Jowar,categorical__district_Dera Ghazi Khan,0.0041654627,District
+Jowar,categorical__district_Lodhran,0.0040951935,District
+Jowar,numerical__NDWI_max,0.0038106565,Sentinel-2
+Jowar,numerical__VH_mean,0.003803843,Sentinel-1
+Jowar,numerical__NDVI_mean,0.0028557181,Sentinel-2
+Jowar,numerical__EVI_max,0.0028317855,Sentinel-2
+Jowar,numerical__VV_VH_mean,0.0028175747,Sentinel-1
+Jowar,numerical__NDVI_max,0.0022000396,Sentinel-2
+Jowar,categorical__district_Hafizabad,0.0021512008,District
+Jowar,categorical__district_Bahawalnagar,0.0019555,District
+Jowar,categorical__district_Narowal,0.0017934038,District
+Jowar,categorical__district_Sialkot,0.0016056383,District
+Jowar,categorical__district_Khanewal,0.0014718162,District
+Jowar,categorical__district_Leiah,0.0013558308,District
+Jowar,categorical__district_Nankana Sahib,0.0011732979,District
+Jowar,numerical__NDWI_mean,0.0010357527,Sentinel-2
+Jowar,categorical__district_Bhakkar,0.000962308,District
+Jowar,categorical__district_Vehari,0.00090681814,District
+Jowar,categorical__district_Muzaffargarh,0.00046755452,District
+Jowar,categorical__district_Rawalpindi,0.00024738596,District
+Jowar,categorical__district_Mandi Bahauddin,0.00022987423,District
+Jowar,categorical__district_Sheikhupura,0.00022403846,District
+Jowar,categorical__district_Chakwal,0.00013999503,District
+Jowar,categorical__district_Attock,7.5473254e-05,District
+Jowar,categorical__district_Mianwali,7.200195e-05,District
+Jowar,categorical__district_Rahim Yar Khan,5.650918e-05,District
+Jowar,categorical__district_Pakpattan,5.428576e-05,District
+Jowar,categorical__district_Okara,5.3600237e-05,District
+Gram,numerical__clay_pct,0.28972638,Soil
+Gram,categorical__district_Dera Ghazi Khan,0.052924797,District
+Gram,numerical__soil_water_content_pct,0.041381653,Soil
+Gram,categorical__district_Muzaffargarh,0.040480517,District
+Gram,categorical__district_Lodhran,0.03932326,District
+Gram,numerical__NDRE_max,0.025985697,Sentinel-2
+Gram,numerical__maximum_temperature_C,0.025814287,Weather
+Gram,numerical__sand_pct,0.024816602,Soil
+Gram,numerical__NDWI_max,0.023718141,Sentinel-2
+Gram,categorical__district_Toba Tek Singh,0.022726452,District
+Gram,categorical__district_Rahim Yar Khan,0.022407237,District
+Gram,numerical__NDRE_mean,0.02022448,Sentinel-2
+Gram,categorical__district_Khanewal,0.019537255,District
+Gram,categorical__district_Vehari,0.01730382,District
+Gram,numerical__year_model,0.016096579,Year
+Gram,numerical__mean_temperature_C,0.015664624,Weather
+Gram,numerical__relative_humidity_mean,0.015564484,Weather
+Gram,categorical__district_Rajanpur,0.015388441,District
+Gram,numerical__EVI_max,0.015150915,Sentinel-2
+Gram,categorical__district_Sargodha,0.01504532,District
+Gram,categorical__district_Jhang,0.014317982,District
+Gram,numerical__VV_max,0.014074796,Sentinel-1
+Gram,numerical__VV_VH_mean,0.014066487,Sentinel-1
+Gram,numerical__solar_radiation_MJ_m2,0.013920002,Weather
+Gram,categorical__district_Leiah,0.01359063,District
+Gram,categorical__district_Sheikhupura,0.012385424,District
+Gram,numerical__minimum_temperature_C,0.011450857,Weather
+Gram,numerical__NDVI_max,0.011075953,Sentinel-2
+Gram,numerical__VV_VH_max,0.010927043,Sentinel-1
+Gram,numerical__VV_mean,0.010772075,Sentinel-1
+Gram,categorical__district_Mianwali,0.010673293,District
+Gram,numerical__soil_organic_carbon_g_kg,0.010190062,Soil
+Gram,categorical__district_Bahawalnagar,0.009560028,District
+Gram,numerical__VH_mean,0.0094313845,Sentinel-1
+Gram,numerical__EVI_mean,0.008893237,Sentinel-2
+Gram,categorical__district_Kasur,0.0087497,District
+Gram,numerical__GNDVI_max,0.008735892,Sentinel-2
+Gram,categorical__district_Faisalabad,0.006899633,District
+Gram,categorical__district_Chiniot,0.0062090266,District
+Gram,numerical__rainfall_total_mm,0.0057817455,Weather
+Gram,numerical__NDVI_mean,0.0042105247,Sentinel-2
+Gram,numerical__GNDVI_mean,0.004158943,Sentinel-2
+Gram,categorical__district_Okara,0.004002716,District
+Gram,categorical__district_Sahiwal,0.003777317,District
+Gram,numerical__VH_max,0.0035136302,Sentinel-1
+Gram,numerical__soil_pH,0.0024911999,Soil
+Gram,categorical__district_Jhelum,0.0014779066,District
+Gram,numerical__NDWI_mean,0.0014640591,Sentinel-2
+Gram,categorical__district_Nankana Sahib,0.0013778699,District
+Gram,categorical__district_Attock,0.0010582845,District
+Gram,categorical__district_Bhakkar,0.00071055803,District
+Gram,categorical__district_Gujrat,0.00030304506,District
+Gram,categorical__district_Chakwal,0.0001959536,District
+Gram,categorical__district_Khushab,0.00015921208,District
+Gram,categorical__district_Pakpattan,4.4818014e-05,District
+Gram,categorical__district_Bahawalpur,4.4389886e-05,District
+Gram,categorical__district_Rawalpindi,1.5510266e-05,District
+Gram,categorical__district_Mandi Bahauddin,5.200027e-06,District
+Gram,categorical__district_Hafizabad,2.6487098e-06,District
+Gram,categorical__district_Gujranwala,0.0,District
+Gram,categorical__district_Narowal,0.0,District
+Gram,categorical__district_Sialkot,0.0,District
+Moong,categorical__district_Khushab,0.22810826,District
+Moong,categorical__district_Rajanpur,0.14420347,District
+Moong,numerical__mean_temperature_C,0.13216129,Weather
+Moong,numerical__minimum_temperature_C,0.054018456,Weather
+Moong,categorical__district_Okara,0.039115824,District
+Moong,categorical__district_Multan,0.029544465,District
+Moong,categorical__district_Rahim Yar Khan,0.028887788,District
+Moong,categorical__district_Faisalabad,0.023246443,District
+Moong,numerical__soil_organic_carbon_g_kg,0.02294477,Soil
+Moong,numerical__NDRE_mean,0.017627392,Sentinel-2
+Moong,categorical__district_Khanewal,0.016229859,District
+Moong,categorical__district_Bahawalnagar,0.015310998,District
+Moong,numerical__VH_mean,0.015201991,Sentinel-1
+Moong,numerical__soil_pH,0.014556125,Soil
+Moong,categorical__district_Dera Ghazi Khan,0.012783687,District
+Moong,numerical__sand_pct,0.012327529,Soil
+Moong,numerical__solar_radiation_MJ_m2,0.011605788,Weather
+Moong,numerical__year_model,0.011402781,Year
+Moong,numerical__clay_pct,0.01025053,Soil
+Moong,numerical__EVI_max,0.0092767,Sentinel-2
+Moong,numerical__soil_water_content_pct,0.008995866,Soil
+Moong,categorical__district_Jhang,0.008989695,District
+Moong,numerical__NDWI_mean,0.008313666,Sentinel-2
+Moong,numerical__NDWI_max,0.008222802,Sentinel-2
+Moong,categorical__district_Leiah,0.00787874,District
+Moong,numerical__EVI_mean,0.0076986123,Sentinel-2
+Moong,numerical__VV_VH_max,0.0076853368,Sentinel-1
+Moong,categorical__district_Bahawalpur,0.0070929267,District
+Moong,numerical__maximum_temperature_C,0.0069530215,Weather
+Moong,numerical__VV_mean,0.0062699374,Sentinel-1
+Moong,numerical__VV_VH_mean,0.0062023783,Sentinel-1
+Moong,categorical__district_Nankana Sahib,0.0057192207,District
+Moong,numerical__NDVI_mean,0.005626154,Sentinel-2
+Moong,categorical__district_Mianwali,0.005419315,District
+Moong,categorical__district_Lodhran,0.005367147,District
+Moong,numerical__rainfall_total_mm,0.0052789967,Weather
+Moong,numerical__GNDVI_max,0.0052514724,Sentinel-2
+Moong,numerical__GNDVI_mean,0.005141116,Sentinel-2
+Moong,numerical__VH_max,0.005001037,Sentinel-1
+Moong,numerical__VV_max,0.0035947836,Sentinel-1
+Moong,numerical__NDVI_max,0.0034180093,Sentinel-2
+Moong,numerical__NDRE_max,0.003390708,Sentinel-2
+Moong,numerical__relative_humidity_mean,0.0025786997,Weather
+Moong,categorical__district_Muzaffargarh,0.0022916049,District
+Moong,categorical__district_Pakpattan,0.002067552,District
+Moong,categorical__district_Bhakkar,0.0013164384,District
+Moong,categorical__district_Kasur,0.0012335635,District
+Moong,categorical__district_Sahiwal,0.0011234514,District
+Moong,categorical__district_Toba Tek Singh,0.00082574197,District
+Moong,categorical__district_Attock,0.0006463379,District
+Moong,categorical__district_Sheikhupura,0.0004549842,District
+Moong,categorical__district_Sargodha,0.000325422,District
+Moong,categorical__district_Vehari,0.00032034633,District
+Moong,categorical__district_Chakwal,0.00023335719,District
+Moong,categorical__district_Rawalpindi,8.317599e-05,District
+Moong,categorical__district_Narowal,6.1015293e-05,District
+Moong,categorical__district_Sialkot,4.3326618e-05,District
+Moong,categorical__district_Mandi Bahauddin,3.9978913e-05,District
+Moong,categorical__district_Jhelum,3.2544354e-05,District
+Moong,categorical__district_Chiniot,7.2918856e-06,District
+Moong,categorical__district_Gujrat,0.0,District
+Sesamum,numerical__clay_pct,0.13410445,Soil
+Sesamum,numerical__soil_water_content_pct,0.050816398,Soil
+Sesamum,numerical__year_model,0.0438198,Year
+Sesamum,numerical__GNDVI_max,0.0437421,Sentinel-2
+Sesamum,categorical__district_Bahawalnagar,0.035340838,District
+Sesamum,numerical__soil_organic_carbon_g_kg,0.035324607,Soil
+Sesamum,numerical__NDRE_mean,0.030985048,Sentinel-2
+Sesamum,categorical__district_Lodhran,0.02763633,District
+Sesamum,categorical__district_Khushab,0.027427712,District
+Sesamum,numerical__mean_temperature_C,0.026633587,Weather
+Sesamum,categorical__district_Muzaffargarh,0.026029795,District
+Sesamum,numerical__soil_pH,0.025567008,Soil
+Sesamum,numerical__minimum_temperature_C,0.024452347,Weather
+Sesamum,numerical__VH_mean,0.023499724,Sentinel-1
+Sesamum,categorical__district_Mianwali,0.022487888,District
+Sesamum,numerical__maximum_temperature_C,0.022464518,Weather
+Sesamum,categorical__district_Narowal,0.02065579,District
+Sesamum,numerical__rainfall_total_mm,0.02040643,Weather
+Sesamum,numerical__solar_radiation_MJ_m2,0.020176271,Weather
+Sesamum,categorical__district_Faisalabad,0.01852875,District
+Sesamum,categorical__district_Rawalpindi,0.017714772,District
+Sesamum,categorical__district_Dera Ghazi Khan,0.0166227,District
+Sesamum,numerical__EVI_max,0.015618456,Sentinel-2
+Sesamum,numerical__VV_mean,0.014772938,Sentinel-1
+Sesamum,numerical__VH_max,0.0142963715,Sentinel-1
+Sesamum,categorical__district_Kasur,0.013758382,District
+Sesamum,numerical__relative_humidity_mean,0.013385875,Weather
+Sesamum,numerical__VV_max,0.013318008,Sentinel-1
+Sesamum,numerical__sand_pct,0.0127988,Soil
+Sesamum,categorical__district_Rajanpur,0.01254293,District
+Sesamum,numerical__GNDVI_mean,0.012083525,Sentinel-2
+Sesamum,numerical__NDRE_max,0.011941018,Sentinel-2
+Sesamum,numerical__EVI_mean,0.0118805375,Sentinel-2
+Sesamum,numerical__VV_VH_max,0.011237519,Sentinel-1
+Sesamum,categorical__district_Bhakkar,0.010869312,District
+Sesamum,numerical__NDWI_max,0.010801436,Sentinel-2
+Sesamum,numerical__NDVI_mean,0.009869577,Sentinel-2
+Sesamum,categorical__district_Sheikhupura,0.009814429,District
+Sesamum,categorical__district_Rahim Yar Khan,0.009006471,District
+Sesamum,numerical__VV_VH_mean,0.0084126,Sentinel-1
+Sesamum,numerical__NDVI_max,0.0073155444,Sentinel-2
+Sesamum,categorical__district_Vehari,0.006705059,District
+Sesamum,categorical__district_Gujrat,0.006499707,District
+Sesamum,categorical__district_Lahore,0.0060250224,District
+Sesamum,categorical__district_Nankana Sahib,0.0056775394,District
+Sesamum,categorical__district_Pakpattan,0.0051036878,District
+Sesamum,categorical__district_Leiah,0.004565171,District
+Sesamum,categorical__district_Sahiwal,0.004377237,District
+Sesamum,numerical__NDWI_mean,0.0035889025,Sentinel-2
+Sesamum,categorical__district_Sargodha,0.0028934071,District
+Sesamum,categorical__district_Khanewal,0.002712583,District
+Sesamum,categorical__district_Multan,0.002702928,District
+Sesamum,categorical__district_Jhang,0.0026779822,District
+Sesamum,categorical__district_Attock,0.0025701984,District
+Sesamum,categorical__district_Sialkot,0.0019417182,District
+Sesamum,categorical__district_Jhelum,0.0015227296,District
+Sesamum,categorical__district_Bahawalpur,0.00086019206,District
+Sesamum,categorical__district_Hafizabad,0.00054300006,District
+Sesamum,categorical__district_Toba Tek Singh,0.00045845337,District
+Sesamum,categorical__district_Okara,0.00034122763,District
+Sesamum,categorical__district_Chakwal,4.4250188e-05,District
+Sesamum,categorical__district_Chiniot,1.7550568e-05,District
+Sesamum,categorical__district_Mandi Bahauddin,6.3773223e-06,District
+Sesamum,categorical__district_Gujranwala,4.4412495e-06,District
+Tobacco,categorical__district_Nankana Sahib,0.1063458,District
+Tobacco,numerical__sand_pct,0.07146464,Soil
+Tobacco,numerical__NDWI_mean,0.053035717,Sentinel-2
+Tobacco,numerical__soil_organic_carbon_g_kg,0.046460524,Soil
+Tobacco,numerical__GNDVI_mean,0.04021539,Sentinel-2
+Tobacco,categorical__district_Attock,0.03541011,District
+Tobacco,numerical__year_model,0.034354236,Year
+Tobacco,numerical__VV_mean,0.031889006,Sentinel-1
+Tobacco,numerical__clay_pct,0.030711386,Soil
+Tobacco,categorical__district_Muzaffargarh,0.026495855,District
+Tobacco,categorical__district_Hafizabad,0.026356414,District
+Tobacco,numerical__minimum_temperature_C,0.025840515,Weather
+Tobacco,numerical__mean_temperature_C,0.025782727,Weather
+Tobacco,numerical__VV_max,0.02534279,Sentinel-1
+Tobacco,categorical__district_Rawalpindi,0.022903346,District
+Tobacco,numerical__VH_max,0.02082447,Sentinel-1
+Tobacco,numerical__soil_pH,0.020654952,Soil
+Tobacco,categorical__district_Khanewal,0.02028513,District
+Tobacco,numerical__solar_radiation_MJ_m2,0.019857356,Weather
+Tobacco,numerical__maximum_temperature_C,0.019474756,Weather
+Tobacco,numerical__NDRE_max,0.019421384,Sentinel-2
+Tobacco,numerical__NDWI_max,0.019405605,Sentinel-2
+Tobacco,numerical__VH_mean,0.01895318,Sentinel-1
+Tobacco,numerical__VV_VH_max,0.01854855,Sentinel-1
+Tobacco,numerical__NDVI_max,0.018425485,Sentinel-2
+Tobacco,categorical__district_Sargodha,0.018241223,District
+Tobacco,categorical__district_Gujranwala,0.016119303,District
+Tobacco,numerical__rainfall_total_mm,0.015819727,Weather
+Tobacco,numerical__VV_VH_mean,0.015671482,Sentinel-1
+Tobacco,numerical__soil_water_content_pct,0.013294892,Soil
+Tobacco,categorical__district_Lodhran,0.012946396,District
+Tobacco,categorical__district_Faisalabad,0.011877946,District
+Tobacco,numerical__GNDVI_max,0.0111320475,Sentinel-2
+Tobacco,numerical__NDVI_mean,0.010326716,Sentinel-2
+Tobacco,categorical__district_Sheikhupura,0.009767734,District
+Tobacco,categorical__district_Lahore,0.008006614,District
+Tobacco,numerical__EVI_max,0.0056128334,Sentinel-2
+Tobacco,numerical__EVI_mean,0.005239288,Sentinel-2
+Tobacco,numerical__relative_humidity_mean,0.0051915986,Weather
+Tobacco,categorical__district_Kasur,0.0051837624,District
+Tobacco,numerical__NDRE_mean,0.0047926055,Sentinel-2
+Tobacco,categorical__district_Pakpattan,0.0045836186,District
+Tobacco,categorical__district_Okara,0.0045715305,District
+Tobacco,categorical__district_Vehari,0.004064626,District
+Tobacco,categorical__district_Bahawalpur,0.0037495228,District
+Tobacco,categorical__district_Sahiwal,0.003635703,District
+Tobacco,categorical__district_Narowal,0.0032800296,District
+Tobacco,categorical__district_Bahawalnagar,0.0023932662,District
+Tobacco,categorical__district_Jhang,0.0015270038,District
+Tobacco,categorical__district_Rajanpur,0.0014196748,District
+Tobacco,categorical__district_Dera Ghazi Khan,0.0013626724,District
+Tobacco,categorical__district_Gujrat,0.0006052918,District
+Tobacco,categorical__district_Chiniot,0.0005987491,District
+Tobacco,categorical__district_Mandi Bahauddin,0.0003677723,District
+Tobacco,categorical__district_Toba Tek Singh,8.593297e-05,District
+Tobacco,categorical__district_Rahim Yar Khan,7.100895e-05,District
+Tobacco,categorical__district_Multan,0.0,District
+Tobacco,categorical__district_Khushab,0.0,District
+Tobacco,categorical__district_Jhelum,0.0,District
+Tobacco,categorical__district_Leiah,0.0,District
+Tobacco,categorical__district_Mianwali,0.0,District
+Tobacco,categorical__district_Sialkot,0.0,District
